@@ -23,4 +23,4 @@ Email support with what you want and why it matters to you.
 
 ## Privacy
 
-Read the privacy policy here: /privacy
+Read the privacy policy here: [Privacy Policy](./privacy)
